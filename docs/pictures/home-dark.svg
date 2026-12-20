@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 300" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="14">
+  <rect width="680" height="300" fill="#0d1117"/>
+  <rect x="20" y="20" width="300" height="260" rx="14" fill="#26215c" stroke="#afa9ec" stroke-width="0.8"/>
+  <text x="40" y="48" font-weight="600" fill="#eeedfe">Work: ~/git</text>
+  <rect x="40" y="68" width="260" height="56" rx="6" fill="#3c3489" stroke="#afa9ec" stroke-width="0.6"/>
+  <text x="170" y="92" text-anchor="middle" font-weight="600" fill="#eeedfe">integrations-home</text>
+  <text x="170" y="112" text-anchor="middle" font-size="12" fill="#cecbf6">factory process, skills</text>
+  <rect x="40" y="140" width="260" height="56" rx="6" fill="#3c3489" stroke="#afa9ec" stroke-width="0.6"/>
+  <text x="170" y="164" text-anchor="middle" font-weight="600" fill="#eeedfe">work board, port 8765</text>
+  <text x="170" y="184" text-anchor="middle" font-size="12" fill="#cecbf6">~/git/.factory</text>
+  <rect x="40" y="212" width="260" height="48" rx="6" fill="#3c3489" stroke="#afa9ec" stroke-width="0.6"/>
+  <text x="170" y="241" text-anchor="middle" fill="#eeedfe">work repos, work token</text>
+  <rect x="360" y="20" width="300" height="260" rx="14" fill="#04342c" stroke="#5dcaa5" stroke-width="0.8"/>
+  <text x="380" y="48" font-weight="600" fill="#e1f5ee">Private: ~/vue-projects</text>
+  <rect x="380" y="68" width="260" height="56" rx="6" fill="#085041" stroke="#5dcaa5" stroke-width="0.6"/>
+  <text x="510" y="92" text-anchor="middle" font-weight="600" fill="#e1f5ee">home (this repo)</text>
+  <text x="510" y="112" text-anchor="middle" font-size="12" fill="#9fe1cb">profile, projects, overlay</text>
+  <rect x="380" y="140" width="260" height="56" rx="6" fill="#085041" stroke="#5dcaa5" stroke-width="0.6"/>
+  <text x="510" y="164" text-anchor="middle" font-weight="600" fill="#e1f5ee">private board, own port</text>
+  <text x="510" y="184" text-anchor="middle" font-size="12" fill="#9fe1cb">~/vue-projects/.factory</text>
+  <rect x="380" y="212" width="260" height="48" rx="6" fill="#085041" stroke="#5dcaa5" stroke-width="0.6"/>
+  <text x="510" y="241" text-anchor="middle" fill="#e1f5ee">private repos, personal token</text>
+  <line x1="300" y1="96" x2="374" y2="96" stroke="#b3b3b3" stroke-width="1.2"/>
+  <path d="M368 91 L376 96 L368 101" fill="none" stroke="#b3b3b3" stroke-width="1.2"/>
+</svg>
